@@ -1,0 +1,127 @@
+== hookscore
+
+HOOK RANKING
+==============================================================================
+->  87.0 STRONG  لا تنزّل أي سكيل قبل هالـ4 فحوصات
+        weakest: SPECIFICITY (75)
+    84.4 STRONG  اختبرت 25 قالب لعبة مجانية، 17 بس فتحت
+        weakest: ADDRESS (70)
+    75.7 STRONG  جربت سكيل المونتاج المجانية على 4 فيديوهات، كلها اشتغلت إلا...
+        weakest: LENGTH (66)
+    48.6 WEAK    جرب هالأداة المجانية
+        weakest: SPECIFICITY (15)
+
+Shoot the top one. If the top one is under 50, none of these are the hook.
+
+== beats
+
+BEAT SHEET  ·  55 words  ·  ~30.0s at 110 wpm  ·  target 30.0s
+========================================================================
+  0:00.0   4.4s  HOOK    اختبرت 25 قالب لعبة مجانية، 17 بس فتحت.
+                         ^ hook runs 4.4s, past the 3s mark
+                         ^ 4.4s on one beat
+  0:04.4   3.8s          الباقي علقوا أو ما ظهر فيهم شي.
+  0:08.2   3.3s          الأداة اسمها OpenGame، مجانية ورخصتها Apache.
+  0:11.4   4.4s  MID     تكتب وصف اللعبة، وهي تبني لك قالب جاهز.
+                         ^ 4.4s on one beat
+  0:15.8   3.8s          جربتها على 25 قالب، وفتحت 17 بس.
+  0:19.6   3.3s          الأفضل منها Sky Runner وCastle Crush.
+  0:22.9   3.3s          لا تصدق الوصف، جربها على شغلك.
+  0:26.2   3.8s  CTA     اكتب كلمة لعبة بالتعليقات وبرسل لك الدليل.
+------------------------------------------------------------------------
+  - Beat 1 takes 4.4s to say. Cut it to 5 words or fewer, or the hook lands after the decision has been made.
+  - Beat(s) 1, 4 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - Loops: the last beat repeats "لعبة" from the hook. Second watches are free reach.
+  - Length is on target (30.0s against 30.0s).
+
+== caption
+
+CAPTION LINT  ·  177 / 2200 chars  ·  2 hashtags  ·  1 ask(s)
+==============================================================
+
+  WHAT THE FEED SHOWS
+  +------------------------------------------------------+
+  | اختبرت 25 قالب لعبة بأداة مجانية، فتح منها 17 بس.    |
+  | هون الصراحة كاملة: شو اشتغل وشو علق، وأي قوالب       |
+  | تستاهل.                                              |
+  | اكتب كلمة "لعبة" بال                                 |
+  +-------------------------------------------- ... more +
+
+  PASS  LENGTH            177 / 2200 characters
+  PASS  FIRST LINE        104 characters, lands whole
+  PASS  HOOK IS CONCRETE  2 number(s) or name(s) in the visible window
+  PASS  HASHTAGS          2 tag(s): #ذكاء_اصطناعي #أدوات_مجانية
+  PASS  TAG PLACEMENT     tags are below the fold
+  PASS  LINKS             no dead links in the body
+  PASS  ONE ASK           one call to action: comment a keyword
+  PASS  EMOJI             0 emoji, 0.0 per 100 characters
+  PASS  SEARCH TERMS      2/2 present, 0 in the visible window
+--------------------------------------------------------------
+  VERDICT  READY
+
+== detect AI-style
+
+AI DETECTION PANEL
+==============================================================
+  BURSTINESS    ........................   0.0
+                variation 0.14 across 5 sentences (want 0.55+)
+  SPECIFICITY   ........................   0.0
+                0 concrete markers, 0.0 per 100 words (want 4+)
+  SLOP DENSITY  ........................   0.0
+                7 stock terms, 14.0 per 100 words (بالإضافة إلى ذلك, بكل سهولة ويسر, تجدر الإشارة إلى أن, حلول مبتكرة, ...)
+  FINGERPRINT   ######################## 100.0
+                0 invisible, 0 em dash, 0 curly quote, 0 ellipsis, 0 hard space
+  VOICE         ######..................  23.4
+                0.0 contractions, 0.0 personal pronouns per 100 words, 1 structural tell(s) [ar-not-just]
+--------------------------------------------------------------
+  HUMAN SCORE   ####....................  14.8   FLAGGED
+
+  Weakest signal: BURSTINESS. Fix that first.
+  ملاحظة: النتيجة المطلقة غير معايرة للعربية الفصحى (تُصنّف نصاً بشرياً كآلي كثيراً).
+  استخدمها للمقارنة بين مسودتين فقط، لا كحكم نهائي.
+
+== detect human-style
+
+AI DETECTION PANEL
+==============================================================
+  BURSTINESS    #####...................  22.7
+                variation 0.33 across 4 sentences (want 0.55+)
+  SPECIFICITY   ######################## 100.0
+                6 concrete markers, 20.7 per 100 words (want 4+)
+  SLOP DENSITY  ######################## 100.0
+                0 stock terms, 0.0 per 100 words
+  FINGERPRINT   ######################## 100.0
+                0 invisible, 0 em dash, 0 curly quote, 0 ellipsis, 0 hard space
+  VOICE         ######################## 100.0
+                13.8 contractions, 13.8 personal pronouns per 100 words, 0 structural tell(s)
+--------------------------------------------------------------
+  HUMAN SCORE   ##############..........  59.8   REVIEW
+
+  Weakest signal: BURSTINESS. Fix that first.
+  ملاحظة: النتيجة المطلقة غير معايرة للعربية الفصحى (تُصنّف نصاً بشرياً كآلي كثيراً).
+  استخدمها للمقارنة بين مسودتين فقط، لا كحكم نهائي.
+
+== humanize
+
+HUMANIZE REPORT
+---------------
+7 machine artefacts removed, 2 structural tells flagged for rewrite
+
+3. SLOP LEXICON
+---------------
+    1x  في عالم اليوم المتسارع  -> اليوم   [ar-stock]
+    1x  ومن الجدير بالذكر أن  -> (deleted)   [ar-stock]
+    1x  تجدر الإشارة إلى أن  -> (deleted)   [ar-stock]
+    1x  بالإضافة إلى ذلك  -> وكمان   [ar-stock]
+    1x  بكل سهولة ويسر  -> بسهولة   [ar-stock]
+    1x  حلول مبتكرة  -> حلول   [ar-stock]
+    1x  في الختام  -> (deleted)   [ar-stock]
+
+4. STRUCTURAL TELLS  (not auto-fixed - rewrite these yourself)
+--------------------------------------------------------------
+    1x  "ليس فقط X بل Y"
+        قل الشي اللي تقصده فعلاً. احذف نصف التمهيد.
+    5x  Uniform sentence length (variation 0.21)
+        Break one sentence in half. Let another run long. Machines write even.
+
+اليوم، أصبحت أدوات الذكاء الاصطناعي ثورة حقيقية. هذه الأدوات ليست فقط سريعة، بل متكاملة أيضاً. حلول تظهر كل يوم. وكمان، يمكنك أن تطلق العنان لإبداعك بسهولة. نأمل أن تكون هذه المعلومات مفيدة.
