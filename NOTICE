@@ -1,0 +1,10 @@
+Instagram Agent Skill, Arabic edition
+
+This is a modified copy of "instagram-agent-skill" by Jake Schincariol
+(https://github.com/Jakeschincariol/instagram-agent-skill), MIT License,
+Copyright (c) 2026 Jake Schincariol. The original LICENSE is included
+unchanged. The structure of the thirteen skills, the 26 hook formulas, the
+scoring ideas and the rules in every SKILL.md are his work.
+
+What the Arabic edition changed is listed in ARABIC.md. It is not endorsed by
+or affiliated with the original author.
